@@ -1,0 +1,11 @@
+E:\Dev\Kiro\MyApi\src\MyApi.Domain\bin\Debug\net10.0\MyApi.Domain.deps.json
+E:\Dev\Kiro\MyApi\src\MyApi.Domain\bin\Debug\net10.0\MyApi.Domain.dll
+E:\Dev\Kiro\MyApi\src\MyApi.Domain\bin\Debug\net10.0\MyApi.Domain.pdb
+E:\Dev\Kiro\MyApi\src\MyApi.Domain\obj\Debug\net10.0\MyApi.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\Dev\Kiro\MyApi\src\MyApi.Domain\obj\Debug\net10.0\MyApi.Domain.AssemblyInfoInputs.cache
+E:\Dev\Kiro\MyApi\src\MyApi.Domain\obj\Debug\net10.0\MyApi.Domain.AssemblyInfo.cs
+E:\Dev\Kiro\MyApi\src\MyApi.Domain\obj\Debug\net10.0\MyApi.Domain.csproj.CoreCompileInputs.cache
+E:\Dev\Kiro\MyApi\src\MyApi.Domain\obj\Debug\net10.0\MyApi.Domain.dll
+E:\Dev\Kiro\MyApi\src\MyApi.Domain\obj\Debug\net10.0\refint\MyApi.Domain.dll
+E:\Dev\Kiro\MyApi\src\MyApi.Domain\obj\Debug\net10.0\MyApi.Domain.pdb
+E:\Dev\Kiro\MyApi\src\MyApi.Domain\obj\Debug\net10.0\ref\MyApi.Domain.dll

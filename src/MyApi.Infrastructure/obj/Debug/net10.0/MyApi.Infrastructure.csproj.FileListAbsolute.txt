@@ -1,0 +1,17 @@
+E:\Dev\Kiro\MyApi\src\MyApi.Infrastructure\bin\Debug\net10.0\MyApi.Infrastructure.deps.json
+E:\Dev\Kiro\MyApi\src\MyApi.Infrastructure\bin\Debug\net10.0\MyApi.Infrastructure.dll
+E:\Dev\Kiro\MyApi\src\MyApi.Infrastructure\bin\Debug\net10.0\MyApi.Infrastructure.pdb
+E:\Dev\Kiro\MyApi\src\MyApi.Infrastructure\bin\Debug\net10.0\MyApi.Application.dll
+E:\Dev\Kiro\MyApi\src\MyApi.Infrastructure\bin\Debug\net10.0\MyApi.Domain.dll
+E:\Dev\Kiro\MyApi\src\MyApi.Infrastructure\bin\Debug\net10.0\MyApi.Domain.pdb
+E:\Dev\Kiro\MyApi\src\MyApi.Infrastructure\bin\Debug\net10.0\MyApi.Application.pdb
+E:\Dev\Kiro\MyApi\src\MyApi.Infrastructure\obj\Debug\net10.0\MyApi.Infrastructure.csproj.AssemblyReference.cache
+E:\Dev\Kiro\MyApi\src\MyApi.Infrastructure\obj\Debug\net10.0\MyApi.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\Dev\Kiro\MyApi\src\MyApi.Infrastructure\obj\Debug\net10.0\MyApi.Infrastructure.AssemblyInfoInputs.cache
+E:\Dev\Kiro\MyApi\src\MyApi.Infrastructure\obj\Debug\net10.0\MyApi.Infrastructure.AssemblyInfo.cs
+E:\Dev\Kiro\MyApi\src\MyApi.Infrastructure\obj\Debug\net10.0\MyApi.Infrastructure.csproj.CoreCompileInputs.cache
+E:\Dev\Kiro\MyApi\src\MyApi.Infrastructure\obj\Debug\net10.0\MyApi.In.40EA9874.Up2Date
+E:\Dev\Kiro\MyApi\src\MyApi.Infrastructure\obj\Debug\net10.0\MyApi.Infrastructure.dll
+E:\Dev\Kiro\MyApi\src\MyApi.Infrastructure\obj\Debug\net10.0\refint\MyApi.Infrastructure.dll
+E:\Dev\Kiro\MyApi\src\MyApi.Infrastructure\obj\Debug\net10.0\MyApi.Infrastructure.pdb
+E:\Dev\Kiro\MyApi\src\MyApi.Infrastructure\obj\Debug\net10.0\ref\MyApi.Infrastructure.dll

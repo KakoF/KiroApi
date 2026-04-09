@@ -1,0 +1,15 @@
+E:\Dev\Kiro\MyApi\src\MyApi.Application\bin\Debug\net10.0\MyApi.Application.deps.json
+E:\Dev\Kiro\MyApi\src\MyApi.Application\bin\Debug\net10.0\MyApi.Application.dll
+E:\Dev\Kiro\MyApi\src\MyApi.Application\bin\Debug\net10.0\MyApi.Application.pdb
+E:\Dev\Kiro\MyApi\src\MyApi.Application\bin\Debug\net10.0\MyApi.Domain.dll
+E:\Dev\Kiro\MyApi\src\MyApi.Application\bin\Debug\net10.0\MyApi.Domain.pdb
+E:\Dev\Kiro\MyApi\src\MyApi.Application\obj\Debug\net10.0\MyApi.Application.csproj.AssemblyReference.cache
+E:\Dev\Kiro\MyApi\src\MyApi.Application\obj\Debug\net10.0\MyApi.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\Dev\Kiro\MyApi\src\MyApi.Application\obj\Debug\net10.0\MyApi.Application.AssemblyInfoInputs.cache
+E:\Dev\Kiro\MyApi\src\MyApi.Application\obj\Debug\net10.0\MyApi.Application.AssemblyInfo.cs
+E:\Dev\Kiro\MyApi\src\MyApi.Application\obj\Debug\net10.0\MyApi.Application.csproj.CoreCompileInputs.cache
+E:\Dev\Kiro\MyApi\src\MyApi.Application\obj\Debug\net10.0\MyApi.Ap.B5EC29D1.Up2Date
+E:\Dev\Kiro\MyApi\src\MyApi.Application\obj\Debug\net10.0\MyApi.Application.dll
+E:\Dev\Kiro\MyApi\src\MyApi.Application\obj\Debug\net10.0\refint\MyApi.Application.dll
+E:\Dev\Kiro\MyApi\src\MyApi.Application\obj\Debug\net10.0\MyApi.Application.pdb
+E:\Dev\Kiro\MyApi\src\MyApi.Application\obj\Debug\net10.0\ref\MyApi.Application.dll
